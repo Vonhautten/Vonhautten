@@ -1,7 +1,3 @@
-<h1 align="center">💫About me?</h1>
-
-###
-
 <!-- ░▒▓ VONHAUTTEN — CYBERPUNK EDGERUNNER README ▓▒░ -->
 
 <div align="center">
@@ -17,52 +13,135 @@
 
 </div>
 
-<br>
-
-## 🔧 Tech Stack
+---
 
 <div align="center">
 
-| Languages | Frameworks | Tools & Design |
-|-----------|------------|----------------|
-| ![C++](https://img.shields.io/badge/C++-00599C?style=for-the-badge&logo=c%2B%2B&logoColor=white) ![C#](https://img.shields.io/badge/C%23-239120?style=for-the-badge&logo=c-sharp&logoColor=white) ![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white) ![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white) ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black) ![PHP](https://img.shields.io/badge/PHP-777BB4?style=for-the-badge&logo=php&logoColor=white) ![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white) ![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white) | ![Bootstrap](https://img.shields.io/badge/Bootstrap-7952B3?style=for-the-badge&logo=bootstrap&logoColor=white) ![Laravel](https://img.shields.io/badge/Laravel-FF2D20?style=for-the-badge&logo=laravel&logoColor=white) ![Tailwind](https://img.shields.io/badge/Tailwind-06B6D4?style=for-the-badge&logo=tailwindcss&logoColor=white) ![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB) ![Vite](https://img.shields.io/badge/Vite-646CFF?style=for-the-badge&logo=vite&logoColor=white) | ![VS Code](https://img.shields.io/badge/VS_Code-007ACC?style=for-the-badge&logo=visual-studio-code&logoColor=white) ![Android Studio](https://img.shields.io/badge/Android_Studio-3DDC84?style=for-the-badge&logo=android-studio&logoColor=white) ![Figma](https://img.shields.io/badge/Figma-F24E1E?style=for-the-badge&logo=figma&logoColor=white) ![Photoshop](https://img.shields.io/badge/Photoshop-31A8FF?style=for-the-badge&logo=adobephotoshop&logoColor=white) ![Blender](https://img.shields.io/badge/Blender-F5792A?style=for-the-badge&logo=blender&logoColor=white) |
-| ![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white) | | |
+<!-- GLITCH HEADER BANNER -->
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=22&pause=800&color=FF003C&center=true&vCenter=true&width=900&lines=%5BSYSTEM+BOOT%5D+Initializing+neural+interface...;%5BNETWORK+LINK%5D+Full-Stack+Developer+%2F+UI+Architect;%5BAUGMENT+ACTIVE%5D+Building+digital+experiences+that+cut+deep;%5BEDGERUNNER+DETECTED%5D+Welcome+to+Night+City%2C+choom" alt="Typing SVG" />
 
 </div>
 
-<br>
+---
 
-## 📊 GitHub Analytics
+## `> NETRUNNER PROFILE`
+
+```diff
++ NAME     : Vonhautten
++ CLASS    : Full-Stack Developer / UI-UX Architect
++ FACTION  : Indie Dev Corps
+- WEAKSPOT : Sleep deprivation & undefined behavior
+```
+
+> *"Just keep running."*
+
+---
+
+## `> TECH STACK`
 
 <div align="center">
 
-<div data-importer="stats" align="center">
+**[ LANGUAGES ]**
+
+![C](https://img.shields.io/badge/C-00FFFF?style=for-the-badge&logo=c&logoColor=0d0d0d)
+![C++](https://img.shields.io/badge/C++-FF003C?style=for-the-badge&logo=c%2B%2B&logoColor=white)
+![C#](https://img.shields.io/badge/C%23-F7E000?style=for-the-badge&logo=c-sharp&logoColor=0d0d0d)
+![Java](https://img.shields.io/badge/Java-FF003C?style=for-the-badge&logo=openjdk&logoColor=white)
+![Python](https://img.shields.io/badge/Python-00FFFF?style=for-the-badge&logo=python&logoColor=0d0d0d)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7E000?style=for-the-badge&logo=javascript&logoColor=0d0d0d)
+![PHP](https://img.shields.io/badge/PHP-FF003C?style=for-the-badge&logo=php&logoColor=white)
+![HTML5](https://img.shields.io/badge/HTML5-F7E000?style=for-the-badge&logo=html5&logoColor=0d0d0d)
+![CSS3](https://img.shields.io/badge/CSS3-00FFFF?style=for-the-badge&logo=css3&logoColor=0d0d0d)
+
+<br>
+
+**[ FRAMEWORKS ]**
+
+![React](https://img.shields.io/badge/React-00FFFF?style=for-the-badge&logo=react&logoColor=0d0d0d)
+![Next.js](https://img.shields.io/badge/Next.js-FF003C?style=for-the-badge&logo=nextdotjs&logoColor=white)
+![Svelte](https://img.shields.io/badge/Svelte-F7E000?style=for-the-badge&logo=svelte&logoColor=0d0d0d)
+![Laravel](https://img.shields.io/badge/Laravel-FF003C?style=for-the-badge&logo=laravel&logoColor=white)
+![NestJS](https://img.shields.io/badge/NestJS-00FFFF?style=for-the-badge&logo=nestjs&logoColor=0d0d0d)
+![Tailwind](https://img.shields.io/badge/Tailwind-00FFFF?style=for-the-badge&logo=tailwindcss&logoColor=0d0d0d)
+![Bootstrap](https://img.shields.io/badge/Bootstrap-F7E000?style=for-the-badge&logo=bootstrap&logoColor=0d0d0d)
+![Vite](https://img.shields.io/badge/Vite-FF003C?style=for-the-badge&logo=vite&logoColor=white)
+
+<br>
+
+**[ DATABASE & CLOUD ]**
+
+![MySQL](https://img.shields.io/badge/MySQL-FF003C?style=for-the-badge&logo=mysql&logoColor=white)
+![SQLite](https://img.shields.io/badge/SQLite-00FFFF?style=for-the-badge&logo=sqlite&logoColor=0d0d0d)
+![Firebase](https://img.shields.io/badge/Firebase-F7E000?style=for-the-badge&logo=firebase&logoColor=0d0d0d)
+
+<br>
+
+**[ TESTING & AUTOMATION ]**
+
+![Playwright](https://img.shields.io/badge/Playwright-FF003C?style=for-the-badge&logo=playwright&logoColor=white)
+
+<br>
+
+**[ ENVIRONMENT ]**
+
+![VS Code](https://img.shields.io/badge/VS_Code-00FFFF?style=for-the-badge&logo=visual-studio-code&logoColor=0d0d0d)
+![Figma](https://img.shields.io/badge/Figma-FF003C?style=for-the-badge&logo=figma&logoColor=white)
+![Blender](https://img.shields.io/badge/Blender-F7E000?style=for-the-badge&logo=blender&logoColor=0d0d0d)
+![Android Studio](https://img.shields.io/badge/Android_Studio-FF003C?style=for-the-badge&logo=android-studio&logoColor=white)
+
+</div>
+
+---
+
+## `> GITHUB ANALYTICS`
+
+<div align="center">
+
   <img src="https://raw.githubusercontent.com/Vonhautten/Vonhautten/languages-output/languages.svg" height="150" alt="languages graph" />
-</div>
+
+<img src="https://github-readme-streak-stats.herokuapp.com?user=Vonhautten&theme=dark&hide_border=true&background=0D0D0D&ring=FF003C&fire=F7E000&currStreakLabel=00FFFF&sideLabels=FF003C&dates=666666&stroke=FF003C" />
 
 </div>
 
-<br>
+---
 
-## 🌐 Connect With Me
+## `> ACTIVITY`
 
 <div align="center">
-  <a href="https://www.youtube.com/@joeparb2352"><img src="https://img.shields.io/badge/YouTube-FF0000?style=for-the-badge&logo=youtube&logoColor=white" /></a>
-  <a href="https://www.instagram.com/jupjupar/"><img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white" /></a>
-  <a href="https://discord.com/channels/users/vond.joepar"><img src="https://img.shields.io/badge/Discord-5865F2?style=for-the-badge&logo=discord&logoColor=white" /></a>
-  <a href="https://github.com/Vonhautten"><img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" /></a>
-</div>
-
-<br>
 
 ![snake gif](https://github.com/vonhautten/vonhautten/blob/output/github-snake-dark.svg)
 
-## 🎵 Now Playing
-
-<div align="center">
-  <a href="https://open.spotify.com/user/rf4gw2swb67nu90qndl87e3xo">
-    <img src="https://spotify-recently-played-readme.vercel.app/api?user=rf4gw2swb67nu90qndl87e3xo&unique=true" width="400" />
-  </a>
 </div>
 
+---
+
+## `> CONNECT`
+
+<div align="center">
+
+> *Find me before the corpos do.*
+
 <br>
+
+[![YouTube](https://img.shields.io/badge/YOUTUBE-FF003C?style=for-the-badge&logo=youtube&logoColor=white&labelColor=0d0d0d)](https://www.youtube.com/@joeparb2352)
+[![Instagram](https://img.shields.io/badge/INSTAGRAM-F7E000?style=for-the-badge&logo=instagram&logoColor=white&labelColor=0d0d0d)](https://www.instagram.com/jupjupar/)
+[![Discord](https://img.shields.io/badge/DISCORD-00FFFF?style=for-the-badge&logo=discord&logoColor=white&labelColor=0d0d0d)](https://discord.com/channels/users/vond.joepar)
+[![GitHub](https://img.shields.io/badge/GITHUB-FF003C?style=for-the-badge&logo=github&logoColor=white&labelColor=0d0d0d)](https://github.com/Vonhautten)
+
+</div>
+
+---
+
+## `> NOW PLAYING`
+
+<div align="center">
+
+[![Spotify](https://spotify-recently-played-readme.vercel.app/api?user=rf4gw2swb67nu90qndl87e3xo&unique=true)](https://open.spotify.com/user/rf4gw2swb67nu90qndl87e3xo)
+
+</div>
+
+---
+
+![visitors](https://visitor-badge.laobi.icu/badge?page_id=Vonhautten.Vonhautten&left_color=0d0d0d&right_color=FF003C&left_text=NETRUNNERS_TRACKED)
+
+</div>
