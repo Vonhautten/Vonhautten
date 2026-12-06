@@ -50,8 +50,6 @@
 ![Python](https://img.shields.io/badge/Python-00FFFF?style=for-the-badge&logo=python&logoColor=0d0d0d)
 ![JavaScript](https://img.shields.io/badge/JavaScript-F7E000?style=for-the-badge&logo=javascript&logoColor=0d0d0d)
 ![PHP](https://img.shields.io/badge/PHP-FF003C?style=for-the-badge&logo=php&logoColor=white)
-![HTML5](https://img.shields.io/badge/HTML5-F7E000?style=for-the-badge&logo=html5&logoColor=0d0d0d)
-![CSS3](https://img.shields.io/badge/CSS3-00FFFF?style=for-the-badge&logo=css3&logoColor=0d0d0d)
 
 <br>
 
